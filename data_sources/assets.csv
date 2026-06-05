@@ -1,0 +1,8 @@
+asset_name,business_unit,product,vendor,internet_facing,criticality,patch_status
+FW-01,Network Security,FortiOS,Fortinet,Yes,Critical,Unpatched
+VPN-01,Infrastructure,Secure Firewall ASA,Cisco,Yes,Critical,Unpatched
+WEB-01,Web Services,GeoServer,OSGeo,Yes,High,Unpatched
+DB-01,Database,Oracle WebLogic Server,Oracle,No,High,Patched
+HELPDESK-01,IT Operations,Windows,Microsoft,No,Medium,Unpatched
+asset_name,business_unit,product,vendor,internet_facing,criticality,patch_status
+FW-01,Network Security,FortiOS,Fortinet,Yes,Critical,Unpatched

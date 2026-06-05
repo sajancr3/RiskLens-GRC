@@ -1,0 +1,3 @@
+from ingestion.entra_ingestor import ingest_entra_dataset
+
+ingest_entra_dataset()

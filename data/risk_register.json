@@ -1,0 +1,29 @@
+[
+    {
+        "risk_id": "RISK-001",
+        "title": "MFA Not Enabled",
+        "owner": "IT Operations",
+        "department": "Infrastructure",
+        "likelihood": 5,
+        "impact": 4,
+        "control_effectiveness": 12
+    },
+    {
+        "risk_id": "RISK-002",
+        "title": "Legacy VPN Infrastructure",
+        "owner": "Network Team",
+        "department": "Network Security",
+        "likelihood": 4,
+        "impact": 5,
+        "control_effectiveness": 8
+    },
+    {
+        "risk_id": "RISK-003",
+        "title": "Privileged Account Sprawl",
+        "owner": "IAM Team",
+        "department": "Identity Security",
+        "likelihood": 4,
+        "impact": 4,
+        "control_effectiveness": 5
+    }
+]

@@ -1,0 +1,6 @@
+user_principal_name,department,role,mfa_enabled,last_login_days,account_enabled,user_type
+alice@company.com,IT,Global Administrator,No,120,Yes,Member
+bob@company.com,Finance,User,Yes,2,Yes,Member
+charlie@company.com,HR,Privileged Role Administrator,No,90,Yes,Member
+david@company.com,IT,User,No,45,Yes,Guest
+eva@company.com,Security,Security Administrator,Yes,180,Yes,Member

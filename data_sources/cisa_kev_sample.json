@@ -1,0 +1,12 @@
+{
+    "vulnerabilities": [
+      {
+        "cveID": "CVE-2024-3400",
+        "vendorProject": "Fortinet",
+        "product": "FortiOS",
+        "vulnerabilityName": "Command Injection",
+        "knownRansomwareCampaignUse": "Known",
+        "requiredAction": "Apply vendor update"
+      }
+    ]
+  }

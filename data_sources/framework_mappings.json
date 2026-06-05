@@ -1,0 +1,22 @@
+{
+    "Known Exploited Vulnerability": {
+      "mitre": "T1190 - Exploit Public-Facing Application",
+      "iso27001": "A.8.8 - Management of Technical Vulnerabilities",
+      "nist_csf": "ID.RA-1 - Asset vulnerabilities are identified and documented"
+    },
+    "Privileged Accounts Without MFA": {
+      "mitre": "T1078 - Valid Accounts",
+      "iso27001": "A.5.17 - Authentication Information",
+      "nist_csf": "PR.AA-1 - Identities and credentials are managed"
+    },
+    "Weak MFA Coverage": {
+      "mitre": "T1110 - Brute Force",
+      "iso27001": "A.5.17 - Authentication Information",
+      "nist_csf": "PR.AA-2 - Identities are proofed and bound to credentials"
+    },
+    "Dormant Accounts": {
+      "mitre": "T1078 - Valid Accounts",
+      "iso27001": "A.5.18 - Access Rights",
+      "nist_csf": "PR.AA-5 - Access permissions are managed"
+    }
+  }
